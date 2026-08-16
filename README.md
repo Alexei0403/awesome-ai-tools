@@ -274,6 +274,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 
 ## Video
 
+- [videos.social](https://videos.social/?utm_source=alexei0403-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) - Turns blogs, PDFs, and prompts into editable faceless videos.
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
 - [Rephrase AI](https://www.rephrase.ai/) - Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
