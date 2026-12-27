@@ -283,6 +283,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 - [Clipwing](https://clipwing.pro/) - A tool for cutting long videos into dozens of short clips.
 - [Recast Studio](https://recast.studio) - AI powered podcast marketing assistant.
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
+- [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into short AI duo videos with a free photo-layout preview and one-time video purchases.
 
 
 ### Animation
